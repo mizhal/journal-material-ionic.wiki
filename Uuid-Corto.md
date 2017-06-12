@@ -8,6 +8,9 @@ Es posible satisfacer ambas condiciones si se reduce el número de dígitos.
 
 Una forma sencilla de presentar un número con menos dígitos es representarlo en una base numérica que tenga más símbolos:
    Si número en base 10, que cuenta con 10 símbolos diferentes, tiene 20 dígitos, en base 64, que cuenta con 64 símbolos, tendrá *menos* dígitos. 
+
    Esto ocurre porque cada vez que el número es mayor que los símbolos disponibles, es necesario añadir un nuevo dígito.
+
       Ejemplo:    
+
            base 10: *26* ---> base 64: *a* 
