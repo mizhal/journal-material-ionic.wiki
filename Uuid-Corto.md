@@ -16,6 +16,6 @@ Una forma sencilla de presentar un número con menos dígitos es representarlo e
 
 >>>base 10: *26* ---> base 64: *a* 
 
-En el sistema los identificadores se generan en base 10, pero se muestran en base 64 en el interfaz para que tengan 3 dígitos en la mayoría de los casos.
+En el sistema los identificadores se generan en base 16, pero se muestran en base 62 en el interfaz para que tengan 3 dígitos en la mayoría de los casos.
 
 Un identificador de tres dígitos es fácil de anotar e incluso de memorizar.
